@@ -11,7 +11,7 @@ alt="Typing SVG"
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/SHAHDEV.COM-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://shahdev.com)
+[![Portfolio](https://img.shields.io/badge/SHAHDEV.COM-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://shahdev.com/work?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_badge)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/devshah1583/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ddevv15)
 
@@ -296,7 +296,7 @@ BUILD BETTER.
 
 ### Let's build something interesting.
 
-[**PORTFOLIO**](https://shahdev.com)
+[**PORTFOLIO**](https://shahdev.com/work?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_footer)
  · 
 [**LINKEDIN**](https://www.linkedin.com/in/devshah1583/)
  · 

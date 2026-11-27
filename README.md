@@ -27,7 +27,7 @@ dev@github:~$ whoami
 > Concentration in Software Engineering
 > Minor in Mathematics
 > Lead Software Developer @ KRYD Collabs
-> Director of Engineering @ DevBrows
+> Director of Engineering & Founding Partner @ DevBrows
 ```
 
 I build products **end-to-end** — from architecture and data models to interfaces, APIs, infrastructure, testing, deployment, and everything that breaks somewhere in between.
@@ -220,7 +220,7 @@ Mobile language-learning application designed around conversational AI rather th
 │       Analytics & growth systems
 │
 ├── DEVBROWS
-│   └── Director of Engineering
+│   └── Director of Engineering & Founding Partner
 │
 │       B2B security products
 │       Enterprise security systems

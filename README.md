@@ -45,56 +45,49 @@ I care less about collecting frameworks and more about understanding **why a sys
 
 <td width="50%" valign="top">
 
-## 💸 FinTrack
+## ✈️ JetCrew
 
-### Personal Finance Platform
+### Staffing Agency Website
 
-A personal finance platform I'm building to track, organize, and better understand financial activity from one place.
-
-I'm using the project to focus on production engineering practices rather than treating testing, security, and infrastructure as afterthoughts.
+A new site for an Amsterdam staffing agency that is moving from event staffing to running clients' flexible workforce. The goal is for a Dutch operations or HR manager to find their sector, trust the compliance story, and send a staffing request.
 
 **Engineering focus**
 
-* Database architecture & migrations
-* Authentication & application security
-* Unit & integration testing
-* End-to-end testing
-* CI/CD workflows
-* Production-oriented architecture
+* Bilingual routes (Dutch / English) with next-intl
+* Contact form through a server action and Resend
+* Shared contracts first: design tokens, route map, messages
+* Built by parallel AI agents through [JSM HQ](https://github.com/ddevv15/jsm-hq), each change reviewed as a PR
 
-`Next.js` `TypeScript` `PostgreSQL` `Vitest` `Playwright`
+`Next.js 16` `React` `TypeScript` `Tailwind CSS v4` `next-intl` `Resend`
 
 <br/>
 
-[**VIEW REPOSITORY →**](https://github.com/ddevv15/fintrack)
+[**VIEW PREVIEW →**](https://jetcrew-kappa.vercel.app)
 
 </td>
 
 <td width="50%" valign="top">
 
-## ⚔️ LLM Arena
+## 💬 Askwell
 
-### Multi-Model AI Evaluation Platform
+### AI Support Chat Widget
 
-A platform for sending the same prompt across multiple language models and comparing their responses side-by-side.
+A chat widget for any website. A business adds its product info as text or a PDF, pastes one `<script>` tag, and visitors get answers from that info.
 
-Rather than simply displaying model output, I'm building around the infrastructure needed to evaluate **how different models actually perform**.
+Early build: I'm laying down the monorepo and shared contracts before the features.
 
 **Engineering focus**
 
-* Parallel LLM execution
-* Streaming responses
-* Server-Sent Events
-* Time-to-first-token measurement
-* Output token tracking
-* Throughput measurement
-* Provider-independent comparison
+* Widget loader in vanilla TypeScript, held under 5 KB
+* Iframe panel served from the Next.js app
+* Shared types and API shapes across packages
+* Planned and tracked through [JSM HQ](https://github.com/ddevv15/jsm-hq)
 
-`Next.js` `TypeScript` `LLMs` `Streaming` `SSE`
+`Next.js` `TypeScript` `Supabase` `pnpm workspaces` `Vitest`
 
 <br/>
 
-[**VIEW REPOSITORY →**](https://github.com/ddevv15/llm-arena)
+[**VIEW REPOSITORY →**](https://github.com/ddevv15/askwell)
 
 </td>
 
@@ -172,6 +165,43 @@ Mobile language-learning application designed around conversational AI rather th
 `React Native` `Expo` `OpenAI Realtime API` `Stream` `Clerk` `TypeScript`
 
 [**VIEW REPOSITORY →**](https://github.com/ddevv15)
+
+---
+
+## 💸 FinTrack
+
+### Personal Finance Platform
+
+A personal finance platform for tracking and organizing financial activity in one place, built to practise production engineering: testing, security and infrastructure from the start.
+
+**Built around**
+
+* Database architecture & migrations
+* Authentication & application security
+* Unit, integration & end-to-end testing
+* CI/CD workflows
+
+`Next.js` `TypeScript` `PostgreSQL` `Vitest` `Playwright`
+
+[**VIEW REPOSITORY →**](https://github.com/ddevv15/fintrack)
+
+---
+
+## ⚔️ LLM Arena
+
+### Multi-Model AI Evaluation Platform
+
+Sends the same prompt to several language models and compares their responses side by side, measuring how each model actually performs.
+
+**Built around**
+
+* Parallel LLM execution with streaming (SSE)
+* Time-to-first-token, output tokens & throughput
+* Provider-independent comparison
+
+`Next.js` `TypeScript` `LLMs` `Streaming` `SSE`
+
+[**VIEW REPOSITORY →**](https://github.com/ddevv15/llm-arena)
 
 ---
 

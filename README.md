@@ -2,10 +2,10 @@
 
 # DEV SHAH
 
-### `SOFTWARE ENGINEER // FULL-STACK // AI // CLOUD // SECURITY`
+### `FULL-STACK ENGINEER // BOOKINGS // PAYMENTS // SECURITY // SEO // ADS`
 
 <img
-src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=888888&center=true&vCenter=true&width=700&lines=building+products+from+0+%E2%86%92+production;exploring+AI+systems+%2B+cloud+infrastructure;engineering+secure+and+scalable+software"
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=888888&center=true&vCenter=true&width=700&lines=running+the+tech+behind+businesses+and+events;640+people+ticketed+at+one+festival;open+to+full-stack+engineering+roles"
 alt="Typing SVG"
 />
 
@@ -15,6 +15,9 @@ alt="Typing SVG"
 [![Hire me for a project](https://img.shields.io/badge/HIRE_ME_FOR_A_PROJECT-C0392B?style=for-the-badge)](https://shahdev.com/contact?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_badge)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/devshah1583/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ddevv15)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/Dev1583)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/ddevv15/)
+[![Crunchbase](https://img.shields.io/badge/CRUNCHBASE-0288D1?style=for-the-badge\&logo=crunchbase\&logoColor=white)](https://www.crunchbase.com/person/dev-shah-d7e1)
 
 </div>
 
@@ -23,21 +26,24 @@ alt="Typing SVG"
 ```txt
 dev@github:~$ whoami
 
-> Full-Stack Engineer & Founder — Gandhinagar, India
+> Full-Stack Engineer — Gandhinagar, India
 > B.S. Computer Science — University of Illinois Chicago
 > Concentration in Software Engineering
 > Minor in Mathematics
 > Lead Software Developer @ KRYD Collabs
 > Director of Engineering & Founding Partner @ DevBrows
-> Building websites and booking systems for businesses
+> Running the tech behind businesses and events
 > Open to engineering roles
 ```
 
-I build products **end-to-end** — from architecture and data models to interfaces, APIs, infrastructure, testing, deployment, and everything that breaks somewhere in between.
+AI has made building a website easy. Making the business behind it run is still hard. That's the part I take on:
 
-Most of my work sits at the intersection of **full-stack engineering, AI systems, cloud infrastructure, security, and product development**.
+* **Bookings and payments** that hold up on the busiest day
+* **Security**, so one bad login or fake invoice doesn't stop you
+* **SEO and ads** that bring in enquiries
+* **One person** who answers when something breaks
 
-I care less about collecting frameworks and more about understanding **why a system should be built a certain way**.
+**How I work:** I write a spec before the code, test what matters (251 automated tests on the festival build), and run AI coding agents under review. The model that reviews is never the one that wrote the code.
 
 ---
 
@@ -406,5 +412,11 @@ BUILD BETTER.
 [**LINKEDIN**](https://www.linkedin.com/in/devshah1583/)
  · 
 [**GITHUB**](https://github.com/ddevv15)
+ · 
+[**X**](https://x.com/Dev1583)
+ · 
+[**INSTAGRAM**](https://www.instagram.com/ddevv15/)
+ · 
+[**CRUNCHBASE**](https://www.crunchbase.com/person/dev-shah-d7e1)
 
 </div>

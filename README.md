@@ -12,6 +12,7 @@ alt="Typing SVG"
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/SHAHDEV.COM-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://shahdev.com/work?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_badge)
+[![Hire me for a project](https://img.shields.io/badge/HIRE_ME_FOR_A_PROJECT-C0392B?style=for-the-badge)](https://shahdev.com/contact?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_badge)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/devshah1583/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ddevv15)
 
@@ -22,12 +23,14 @@ alt="Typing SVG"
 ```txt
 dev@github:~$ whoami
 
-> Software Engineer
+> Full-Stack Engineer & Founder — Gandhinagar, India
 > B.S. Computer Science — University of Illinois Chicago
 > Concentration in Software Engineering
 > Minor in Mathematics
 > Lead Software Developer @ KRYD Collabs
 > Director of Engineering & Founding Partner @ DevBrows
+> Building websites and booking systems for businesses
+> Open to engineering roles
 ```
 
 I build products **end-to-end** — from architecture and data models to interfaces, APIs, infrastructure, testing, deployment, and everything that breaks somewhere in between.
@@ -38,7 +41,51 @@ I care less about collecting frameworks and more about understanding **why a sys
 
 ---
 
-# `01 // CURRENTLY BUILDING`
+# `01 // FOR BUSINESSES`
+
+Have a business? I build **websites people can find on Google** and **booking or ticketing systems customers can pay through**.
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+## 🎟️ Maa Shakti Navratri 2026
+
+### Ticketing for a 10-night Garba festival
+
+Bilingual booking (English and Gujarati), UPI payments and QR gate entry, from first commit to opening night in 30 days.
+
+* **640** ticket holders
+* **₹1.9 lakh** in tickets
+* **94.6%** show-up rate
+
+[**READ THE CASE STUDY →**](https://shahdev.com/work/maa-shakti-navratri-2026?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_business)
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🏗️ Local business websites
+
+### From a WhatsApp PDF to a site that shows up in search
+
+[Sakman Buildcon](https://sakmanbuildcon.com) and [The King Group](https://thekinggroup.in) used to share a PDF on WhatsApp. Now customers find them on Google.
+
+I've also built sites for construction companies, an exporter, a clinic, a motel and a creative studio.
+
+[**SEE CLIENT WORK →**](https://shahdev.com/work?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_business&type=client)
+
+</td>
+
+</tr>
+</table>
+
+Not sure what you need? [Tell me the problem](https://shahdev.com/contact?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_business), and I'll tell you honestly whether a website will fix it.
+
+---
+
+# `02 // CURRENTLY BUILDING`
 
 <table>
 <tr>
@@ -96,7 +143,7 @@ Early build: I'm laying down the monorepo and shared contracts before the featur
 
 ---
 
-# `02 // SELECTED SYSTEMS`
+# `03 // SELECTED SYSTEMS`
 
 ## 🛡️ Exposure IQ
 
@@ -205,7 +252,7 @@ Sends the same prompt to several language models and compares their responses si
 
 ---
 
-# `03 // ENGINEERING STACK`
+# `04 // ENGINEERING STACK`
 
 <div align="center">
 
@@ -235,7 +282,7 @@ Sends the same prompt to several language models and compares their responses si
 
 ---
 
-# `04 // EXPERIENCE`
+# `05 // EXPERIENCE`
 
 ```txt
 2025 → NOW
@@ -267,7 +314,33 @@ Sends the same prompt to several language models and compares their responses si
 
 ---
 
-# `05 // HOW I LIKE TO BUILD`
+# `06 // CERTIFICATIONS`
+
+```txt
+2026
+├── Anthropic — Claude Academy
+│   ├── Claude Code in Action
+│   ├── Claude Code 101
+│   ├── Claude Platform 101
+│   ├── AI Fluency for Builders
+│   ├── Introduction to Claude Cowork
+│   ├── Introduction to Claude Tag
+│   └── Claude 101
+├── BroncoCTF 2026 — Santa Clara University
+│   └── Team DEVBROWS: 40 of 45 challenges, 2,169 points
+└── Cisco Networking Academy Learn-A-Thon 2025 & 2026
+
+2025 and earlier
+├── Google — Gemini & Imagen, Prompt Design in Vertex AI
+├── HackerRank — Software Engineer, JavaScript
+└── Argusoft — Software Engineer Intern
+```
+
+[**VIEW ALL WITH VERIFICATION LINKS →**](https://shahdev.com/about?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_certs)
+
+---
+
+# `07 // HOW I LIKE TO BUILD`
 
 ```ts
 while (building) {
@@ -289,7 +362,7 @@ I'm especially interested in engineering problems involving:
 
 ---
 
-# `06 // GITHUB`
+# `08 // GITHUB`
 
 <div align="center">
 
@@ -327,6 +400,8 @@ BUILD BETTER.
 ### Let's build something interesting.
 
 [**PORTFOLIO**](https://shahdev.com/work?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_footer)
+ · 
+[**CONTACT**](https://shahdev.com/contact?utm_source=github&utm_medium=social&utm_campaign=profile&utm_content=readme_footer)
  · 
 [**LINKEDIN**](https://www.linkedin.com/in/devshah1583/)
  · 
